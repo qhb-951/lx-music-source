@@ -93,7 +93,7 @@
     "api.music.lerd.dpdns.org": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "异常"
+      "last_status": "可用"
     },
     "api.nki.pw": {
       "consecutive_failures": 0,
@@ -106,9 +106,9 @@
       "last_status": "可用"
     },
     "api.vkeys.cn": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
-      "last_status": "异常"
+      "consecutive_failures": 0,
+      "last_error": null,
+      "last_status": "可用"
     },
     "api.vsaa.cn": {
       "consecutive_failures": 0,
@@ -151,9 +151,9 @@
       "last_status": "可用"
     },
     "api.yutangxiaowu.cn": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     },
     "c.wwwweb.top": {
       "consecutive_failures": 0,
@@ -168,7 +168,7 @@
     "cyapi.top": {
       "consecutive_failures": 0,
       "last_error": null,
-      "last_status": "可用"
+      "last_status": "异常"
     },
     "ffapi.cn": {
       "consecutive_failures": 0,
@@ -181,8 +181,8 @@
       "last_status": "可用"
     },
     "lxmusicapi.onrender.com": {
-      "consecutive_failures": 0,
-      "last_error": null,
+      "consecutive_failures": 1,
+      "last_error": "timeout",
       "last_status": "异常"
     },
     "m-api.ceseet.me": {
@@ -247,12 +247,12 @@
     },
     "proxy.qishui.vsaa.cn": {
       "consecutive_failures": 2,
-      "last_error": "refused",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "qt.haitangw.net": {
-      "consecutive_failures": 1,
-      "last_error": "timeout",
+      "consecutive_failures": 0,
+      "last_error": null,
       "last_status": "异常"
     },
     "source.shiqianjiang.cn": {
@@ -282,18 +282,18 @@
     },
     "yy.zddyr.top": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "zddyr.top": {
       "consecutive_failures": 2,
-      "last_error": "dns_nxdomain",
+      "last_error": "timeout",
       "last_status": "失效"
     },
     "zrcdy.dpdns.org": {
-      "consecutive_failures": 0,
-      "last_error": null,
-      "last_status": "可用"
+      "consecutive_failures": 1,
+      "last_error": "timeout",
+      "last_status": "异常"
     }
   },
   "sources": {
@@ -307,12 +307,12 @@
     "huibq": "异常",
     "hyw": "可用",
     "jiexiang": "可用",
-    "juhe": "异常",
+    "juhe": "可用",
     "qdy": "可用",
     "qingliang": "可用",
     "suyin": "可用",
     "xinghai": "可用",
     "xinglan": "可用"
   },
-  "updated_at": "2026-12-28 05:12"
+  "updated_at": "2026-12-29 08:49"
 }
